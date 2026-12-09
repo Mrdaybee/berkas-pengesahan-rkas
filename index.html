@@ -25,12 +25,12 @@
   header p { font-size: 15px; color: #64748b; line-height: 1.6; }
   .pilihan {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 20px;
     width: 100%;
-    max-width: 760px;
+    max-width: 1020px;
   }
-  @media (max-width: 640px) { .pilihan { grid-template-columns: 1fr; } }
+  @media (min-width: 900px) { .pilihan { grid-template-columns: 1fr 1fr 1fr; } }
   .kartu {
     background: #ffffff;
     border: 1px solid #dbe7dd;
@@ -55,8 +55,10 @@
     font-size: 26px; color: #ffffff; background: #16a34a;
   }
   .kartu:nth-child(2) .ikon { background: #2563eb; }
+  .kartu:nth-child(3) .ikon { background: #d97706; }
   .kartu h2 { font-size: 20px; color: #14532d; }
   .kartu:nth-child(2) h2 { color: #1e3a8a; }
+  .kartu:nth-child(3) h2 { color: #92400e; }
   .kartu p { font-size: 14px; line-height: 1.65; color: #64748b; flex: 1; }
   .tombol {
     display: inline-block;
@@ -65,6 +67,7 @@
     color: #16a34a;
   }
   .kartu:nth-child(2) .tombol { color: #2563eb; }
+  .kartu:nth-child(3) .tombol { color: #d97706; }
   footer { margin-top: 36px; font-size: 12px; color: #94a3b8; text-align: center; }
 </style>
 </head>
@@ -88,6 +91,13 @@
       <h2>Berkas Pengesahan RKAS</h2>
       <p>Menyusun berkas pengesahan RKAS — identitas sekolah, anggaran dan nomor surat, standar harga, PTK dan tim BOS, AKBB, RKBMD, dan RKPBMD.</p>
       <span class="tombol">Buka Berkas Pengesahan &rarr;</span>
+    </a>
+
+    <a class="kartu" href="pembaca-rapor-mutu.html">
+      <div class="ikon">&#128202;</div>
+      <h2>Pembaca Rapor Mutu</h2>
+      <p>Membaca file unduhan Rapor Pendidikan — lembar kerja ARKAS dan dokumen RKJP otomatis, lengkap dengan ringkasan eksekutif dan prioritas benahi.</p>
+      <span class="tombol">Buka Pembaca Rapor Mutu &rarr;</span>
     </a>
   </main>
 
